@@ -4,3 +4,4 @@ Reset practice
 Stash practice
 Cherry-pick practice
 Rebase practice 
+Reflog rescue practice
