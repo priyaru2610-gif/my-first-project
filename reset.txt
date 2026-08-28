@@ -6,3 +6,4 @@ Cherry-pick practice
 Rebase practice 
 Reflog rescue practice
 diff practice
+Push practice
